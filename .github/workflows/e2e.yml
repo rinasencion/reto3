@@ -26,6 +26,14 @@ jobs:
       - name: Install Playwright browsers
         run: npx playwright install --with-deps
 
+      - name: Validate secrets for E2E
+        env:
+          APP_USERNAME: ${{ secrets.APP_USERNAME }}
+          APP_PASSWORD: ${{ secrets.APP_PASSWORD }}
+        run: |
+          if [ -z "$APP_USERNAME" ]; then echo "ERROR: APP_USERNAME secret is missing"; exit 1; fi
+          if [ -z "$APP_PASSWORD" ]; then echo "ERROR: APP_PASSWORD secret is missing"; exit 1; fi
+
       - name: Run E2E tests (Cucumber + Playwright)
         env:
           APP_USERNAME: ${{ secrets.APP_USERNAME }}

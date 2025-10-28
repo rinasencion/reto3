@@ -67,21 +67,36 @@ function downloadJar(url, dest) {
   // use -g to point to karate config directory and -o to place reports in target/
   // include pretty format to get readable console output
   const javaArgs = ['-Dapi.baseUrl=' + baseUrl, '-jar', KARATE_JAR, '-g', 'karate', '-o', 'target', '-f', 'pretty', 'karate/api'];
-    console.log('Running: java', javaArgs.join(' '));
-    const run = spawn('java', javaArgs, { stdio: 'inherit' });
-        run.on('exit', (c) => {
-          if (mockProcess) {
-            try { mockProcess.kill(); } catch(e) {}
+      console.log('Running: java', javaArgs.join(' '));
+      const outDir = path.resolve(process.cwd(), 'target');
+      try { fs.mkdirSync(outDir, { recursive: true }); } catch(e) {}
+      const logFile = path.resolve(outDir, 'karate-run.log');
+      const fout = fs.createWriteStream(logFile, { flags: 'w' });
+      const run = spawn('java', javaArgs, { stdio: ['ignore', 'pipe', 'pipe'] });
+      run.stdout.pipe(fout);
+      run.stderr.pipe(fout);
+      run.on('exit', (c) => {
+        if (mockProcess) {
+          try { mockProcess.kill(); } catch(e) {}
+        }
+        fout.end(() => {
+          try {
+            const content = fs.readFileSync(logFile, 'utf8');
+            console.log('\n===== Karate output =====\n');
+            console.log(content);
+          } catch(e) {
+            console.error('Could not read karate log:', e);
           }
           process.exit(c);
         });
-        run.on('error', (err) => {
-          if (mockProcess) {
-            try { mockProcess.kill(); } catch(e) {}
-          }
-          console.error('Failed to start Karate:', err);
-          process.exit(3);
-        });
+      });
+      run.on('error', (err) => {
+        if (mockProcess) {
+          try { mockProcess.kill(); } catch(e) {}
+        }
+        console.error('Failed to start Karate:', err);
+        process.exit(3);
+      });
     });
   } catch (err) {
     console.error('Error running Karate:', err);
