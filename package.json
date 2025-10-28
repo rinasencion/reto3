@@ -1,0 +1,25 @@
+{
+  "name": "saucedemo-e2e-api-tests",
+  "version": "1.0.0",
+  "description": "E2E and API testing project using Playwright with Screenplay pattern and Karate",
+  "scripts": {
+    "test:api": "node scripts/run-karate.js",
+    "test:e2e": "ts-node -r tsconfig-paths/register node_modules/@cucumber/cucumber/bin/cucumber.js -c cucumber.js",
+    "test": "npm run test:e2e && npm run test:api"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.39.0",
+    "body-parser": "^2.2.0",
+    "dotenv": "^16.3.1",
+    "express": "^5.1.0",
+    "typescript": "^5.2.2"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.2.0",
+    "@types/cucumber": "^7.0.3",
+    "@types/expect": "^24.3.0",
+    "@types/node": "^20.8.10",
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0"
+  }
+}

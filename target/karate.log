@@ -1,0 +1,8 @@
+14:32:32.615 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+14:35:21.181 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+14:39:20.441 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+14:40:21.944 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+14:42:05.405 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+14:42:05.770 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+14:46:18.232 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+14:46:18.560 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
