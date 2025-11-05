@@ -8,3 +8,2015 @@
 14:46:18.560 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
 14:51:18.551 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
 14:51:18.997 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+15:14:33.826 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+15:14:34.167 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+15:37:46.998 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+15:37:47.415 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+15:45:06.242 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+15:45:06.584 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+15:53:14.577 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+15:53:14.999 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+15:54:47.306 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+15:54:47.636 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+16:02:01.636 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+16:02:02.036 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+16:05:14.956 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+16:05:15.221 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+16:13:34.423 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+16:13:34.758 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+16:14:53.254 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+16:14:53.611 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+16:15:41.878 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+16:16:07.574 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+16:16:07.865 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+16:18:40.978 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+16:18:41.394 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+16:40:44.415 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+16:40:44.843 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+16:48:53.803 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+16:48:54.130 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+16:55:57.092 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+16:55:57.405 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+17:08:23.675 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+17:08:24.026 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+17:12:24.817 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+17:12:25.071 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+20:53:20.183 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+20:53:20.725 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+20:56:38.665 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+20:56:39.063 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+21:01:24.528 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+21:01:26.001 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+21:13:37.870 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+21:13:38.260 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+21:35:05.185 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+21:35:06.094 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+21:38:46.462 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+21:38:46.927 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+21:42:03.613 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+21:42:04.050 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+21:44:55.499 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+21:44:56.063 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+21:57:16.689 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+21:57:17.632 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+21:57:20.770 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+21:57:22.980 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+21:57:26.509 [main]  DEBUG com.intuit.karate - response time in milliseconds: 3520
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+21:57:26.536 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:11
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 3520, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:11
+21:57:26.581 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+21:57:26.639 [main]  DEBUG com.intuit.karate - request:
+1 > GET http://localhost:8080/products
+1 > Accept: application/json
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+
+
+21:57:26.677 [main]  DEBUG com.intuit.karate - response time in milliseconds: 32
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+21:57:26.681 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:17
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 32, url: http://localhost:8080/products, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:17
+21:57:26.693 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+21:57:26.706 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+21:57:26.730 [main]  DEBUG com.intuit.karate - response time in milliseconds: 18
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+21:57:26.735 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:26
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 18, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:26
+21:57:26.752 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+21:57:26.765 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+21:57:26.785 [main]  DEBUG com.intuit.karate - response time in milliseconds: 17
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+21:57:26.788 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:42
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 17, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:42
+21:57:28.990 [main]  INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 1 (0 remaining) karate/api/SauceDemoApi.feature
+22:07:48.162 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+22:07:48.497 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+22:07:48.503 [main]  INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1762312068499
+22:07:49.723 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:07:50.159 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:07:50.856 [main]  DEBUG com.intuit.karate - response time in milliseconds: 693
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:07:50.867 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:11
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 693, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:11
+22:07:50.877 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:07:50.884 [main]  DEBUG com.intuit.karate - request:
+1 > GET http://localhost:8080/products
+1 > Accept: application/json
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+
+
+22:07:50.901 [main]  DEBUG com.intuit.karate - response time in milliseconds: 16
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:07:50.903 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:17
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 16, url: http://localhost:8080/products, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:17
+22:07:50.912 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:07:50.919 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:07:50.937 [main]  DEBUG com.intuit.karate - response time in milliseconds: 18
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:07:50.942 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:26
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 18, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:26
+22:07:50.947 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:07:50.952 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:07:50.975 [main]  DEBUG com.intuit.karate - response time in milliseconds: 23
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:07:50.977 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:42
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 23, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:42
+22:07:51.575 [main]  INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 1 (0 remaining) karate/api/SauceDemoApi.feature
+22:12:53.934 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+22:12:54.265 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+22:12:54.271 [main]  INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1762312374266
+22:12:55.331 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:12:55.824 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/x-www-form-urlencoded
+1 > Content-Length: 44
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+username=standard_user&password=secret_sauce
+
+22:12:56.152 [main]  DEBUG com.intuit.karate - response time in milliseconds: 328
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:12:56.163 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:13
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 328, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:13
+22:12:56.175 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:12:56.184 [main]  DEBUG com.intuit.karate - request:
+1 > GET http://localhost:8080/products
+1 > Accept: application/json
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+
+
+22:12:56.259 [main]  DEBUG com.intuit.karate - response time in milliseconds: 75
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:12:56.260 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:19
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 75, url: http://localhost:8080/products, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:19
+22:12:56.267 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:12:56.273 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/x-www-form-urlencoded
+1 > Content-Length: 44
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+username=standard_user&password=secret_sauce
+
+22:12:56.281 [main]  DEBUG com.intuit.karate - response time in milliseconds: 8
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:12:56.284 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:30
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 8, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:30
+22:12:56.290 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:12:56.305 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/x-www-form-urlencoded
+1 > Content-Length: 44
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+username=standard_user&password=secret_sauce
+
+22:12:56.311 [main]  DEBUG com.intuit.karate - response time in milliseconds: 5
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:12:56.317 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:47
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 5, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:47
+22:12:56.969 [main]  INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 1 (0 remaining) karate/api/SauceDemoApi.feature
+22:14:22.835 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+22:14:23.063 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+22:14:23.073 [main]  INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1762312463063
+22:14:24.130 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:14:24.554 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:14:24.626 [main]  DEBUG com.intuit.karate - response time in milliseconds: 69
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:14:24.638 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:12
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 69, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:12
+22:14:24.653 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:14:24.658 [main]  DEBUG com.intuit.karate - request:
+1 > GET http://localhost:8080/products
+1 > Accept: application/json
+1 > Content-Type: application/json
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+
+
+22:14:24.669 [main]  DEBUG com.intuit.karate - response time in milliseconds: 6
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:14:24.672 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:18
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 6, url: http://localhost:8080/products, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:18
+22:14:24.680 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:14:24.689 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:14:24.701 [main]  DEBUG com.intuit.karate - response time in milliseconds: 12
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:14:24.702 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:26
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 12, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:26
+22:14:24.711 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:14:24.772 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:14:24.846 [main]  DEBUG com.intuit.karate - response time in milliseconds: 74
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:14:24.848 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:39
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 74, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:39
+22:14:25.454 [main]  INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 1 (0 remaining) karate/api/SauceDemoApi.feature
+22:14:49.527 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+22:14:49.794 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+22:14:49.798 [main]  INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1762312489795
+22:14:50.801 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:14:51.178 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:14:51.230 [main]  DEBUG com.intuit.karate - response time in milliseconds: 52
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:14:51.237 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:12
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 52, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:12
+22:14:51.258 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:14:51.263 [main]  DEBUG com.intuit.karate - request:
+1 > GET http://localhost:8080/products
+1 > Accept: application/json
+1 > Content-Type: application/json
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+
+
+22:14:51.271 [main]  DEBUG com.intuit.karate - response time in milliseconds: 8
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:14:51.272 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:18
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 8, url: http://localhost:8080/products, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:18
+22:14:51.279 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:14:51.285 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:14:51.295 [main]  DEBUG com.intuit.karate - response time in milliseconds: 8
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:14:51.298 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:26
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 8, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:26
+22:14:51.304 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:14:51.317 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:14:51.317 [main]  DEBUG com.intuit.karate - response time in milliseconds: 0
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:14:51.317 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:39
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 0, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:39
+22:14:51.914 [main]  INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 1 (0 remaining) karate/api/SauceDemoApi.feature
+22:17:26.112 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+22:17:26.319 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+22:17:26.319 [main]  INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1762312646319
+22:17:27.388 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:17:27.808 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:17:27.922 [main]  DEBUG com.intuit.karate - response time in milliseconds: 108
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:17:27.932 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:12
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 108, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:12
+22:17:27.947 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:17:27.951 [main]  DEBUG com.intuit.karate - request:
+1 > GET http://localhost:8080/products
+1 > Accept: application/json
+1 > Content-Type: application/json
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+
+
+22:17:27.964 [main]  DEBUG com.intuit.karate - response time in milliseconds: 13
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:17:27.964 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:18
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 13, url: http://localhost:8080/products, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:18
+22:17:27.975 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:17:27.981 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:17:27.990 [main]  DEBUG com.intuit.karate - response time in milliseconds: 8
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:17:27.990 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:26
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 8, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:26
+22:17:27.998 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:17:28.009 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:17:28.024 [main]  DEBUG com.intuit.karate - response time in milliseconds: 14
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:17:28.026 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:39
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 14, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:39
+22:17:28.576 [main]  INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 1 (0 remaining) karate/api/SauceDemoApi.feature
+22:23:10.232 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+22:23:10.470 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+22:23:10.470 [main]  INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1762312990470
+22:23:11.503 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:23:11.935 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:23:12.465 [main]  DEBUG com.intuit.karate - response time in milliseconds: 530
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:23:12.474 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:12
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 530, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:12
+22:23:12.496 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:23:12.498 [main]  DEBUG com.intuit.karate - request:
+1 > GET http://localhost:8080/products
+1 > Accept: application/json
+1 > Content-Type: application/json
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+
+
+22:23:12.522 [main]  DEBUG com.intuit.karate - response time in milliseconds: 19
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:23:12.524 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:18
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 19, url: http://localhost:8080/products, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:18
+22:23:12.530 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:23:12.536 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:23:12.545 [main]  DEBUG com.intuit.karate - response time in milliseconds: 8
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:23:12.548 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:26
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 8, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:26
+22:23:12.554 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:23:12.569 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:23:12.579 [main]  DEBUG com.intuit.karate - response time in milliseconds: 10
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:23:12.582 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:39
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 10, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:39
+22:23:13.185 [main]  INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 1 (0 remaining) karate/api/SauceDemoApi.feature
+22:24:28.316 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+22:24:28.559 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+22:24:28.565 [main]  INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1762313068559
+22:24:29.468 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:24:29.892 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:24:29.951 [main]  DEBUG com.intuit.karate - response time in milliseconds: 56
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:24:29.962 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:12
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 56, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:12
+22:24:29.975 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:24:29.979 [main]  DEBUG com.intuit.karate - request:
+1 > GET http://localhost:8080/products
+1 > Accept: application/json
+1 > Content-Type: application/json
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+
+
+22:24:29.988 [main]  DEBUG com.intuit.karate - response time in milliseconds: 6
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:24:29.989 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:18
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 6, url: http://localhost:8080/products, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:18
+22:24:29.996 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:24:30.004 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:24:30.013 [main]  DEBUG com.intuit.karate - response time in milliseconds: 8
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:24:30.015 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:26
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 8, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:26
+22:24:30.022 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:24:30.033 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:24:30.040 [main]  DEBUG com.intuit.karate - response time in milliseconds: 7
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:24:30.040 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:39
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 7, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:39
+22:24:30.598 [main]  INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 1 (0 remaining) karate/api/SauceDemoApi.feature
+22:26:40.173 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+22:26:40.374 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+22:26:40.384 [main]  INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1762313200384
+22:26:41.404 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:26:41.824 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:26:42.118 [main]  DEBUG com.intuit.karate - response time in milliseconds: 287
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:26:42.130 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:12
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 287, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:12
+22:26:42.143 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:26:42.149 [main]  DEBUG com.intuit.karate - request:
+1 > GET http://localhost:8080/products
+1 > Accept: application/json
+1 > Content-Type: application/json
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+
+
+22:26:42.158 [main]  DEBUG com.intuit.karate - response time in milliseconds: 7
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:26:42.161 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:18
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 7, url: http://localhost:8080/products, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:18
+22:26:42.168 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:26:42.174 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:26:42.181 [main]  DEBUG com.intuit.karate - response time in milliseconds: 7
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:26:42.186 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:26
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 7, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:26
+22:26:42.191 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:26:42.203 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:26:42.209 [main]  DEBUG com.intuit.karate - response time in milliseconds: 6
+1 < 400
+1 < Pragma: no-cache
+1 < Cache-Control: no-cache, no-store, must-revalidate
+1 < Content-Security-Policy: default-src 'none'; script-src 'self'; connect-src 'self'; child-src 'self'; img-src 'self' data:; font-src 'self' data:; style-src 'self'
+1 < Referrer-Policy: no-referrer
+1 < Access-Control-Allow-Methods: GET,POST,OPTIONS
+1 < Access-Control-Allow-Headers: ZAP-Header
+1 < X-Frame-Options: DENY
+1 < X-XSS-Protection: 1; mode=block
+1 < X-Content-Type-Options: nosniff
+1 < X-Clacks-Overhead: GNU Terry Pratchett
+1 < Content-Length: 10
+1 < Content-Type: text/plain; charset=UTF-8
+Bad Format
+
+22:26:42.211 [main]  ERROR com.intuit.karate - karate/api/SauceDemoApi.feature:39
+Then status 200
+status code was: 400, expected: 200, response time in milliseconds: 6, url: http://localhost:8080/login, response: 
+Bad Format
+karate/api/SauceDemoApi.feature:39
+22:26:42.853 [main]  INFO  com.intuit.karate.Suite - <<fail>> feature 1 of 1 (0 remaining) karate/api/SauceDemoApi.feature
+22:31:47.680 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+22:31:48.008 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+22:31:48.014 [main]  INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1762313508009
+22:31:49.062 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:31:49.477 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:31:49.528 [main]  DEBUG com.intuit.karate - response time in milliseconds: 48
+1 < 200
+1 < Content-Type: application/json
+1 < Date: Wed, 05 Nov 2025 03:31:49 GMT
+1 < Connection: keep-alive
+1 < Keep-Alive: timeout=5
+1 < Transfer-Encoding: chunked
+{"authToken":"fake-jwt-token"}
+
+22:31:49.554 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:31:49.559 [main]  DEBUG com.intuit.karate - request:
+1 > GET http://localhost:8080/products
+1 > Accept: application/json
+1 > Content-Type: application/json
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+
+
+22:31:49.563 [main]  DEBUG com.intuit.karate - response time in milliseconds: 3
+1 < 200
+1 < Content-Type: application/json
+1 < Date: Wed, 05 Nov 2025 03:31:49 GMT
+1 < Connection: keep-alive
+1 < Keep-Alive: timeout=5
+1 < Transfer-Encoding: chunked
+[{"id":1,"name":"Item 1","price":10},{"id":2,"name":"Item 2","price":20}]
+
+22:31:49.583 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:31:49.588 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:31:49.593 [main]  DEBUG com.intuit.karate - response time in milliseconds: 2
+1 < 200
+1 < Content-Type: application/json
+1 < Date: Wed, 05 Nov 2025 03:31:49 GMT
+1 < Connection: keep-alive
+1 < Keep-Alive: timeout=5
+1 < Transfer-Encoding: chunked
+{"authToken":"fake-jwt-token"}
+
+22:31:49.606 [main]  DEBUG com.intuit.karate - request:
+2 > GET http://localhost:8080/products
+2 > Authorization: Bearer fake-jwt-token
+2 > Host: localhost:8080
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+2 > Accept-Encoding: gzip,deflate
+
+
+22:31:49.610 [main]  DEBUG com.intuit.karate - response time in milliseconds: 3
+2 < 200
+2 < Content-Type: application/json
+2 < Date: Wed, 05 Nov 2025 03:31:49 GMT
+2 < Connection: keep-alive
+2 < Keep-Alive: timeout=5
+2 < Transfer-Encoding: chunked
+[{"id":1,"name":"Item 1","price":10},{"id":2,"name":"Item 2","price":20}]
+
+22:31:49.618 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:31:49.623 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:31:49.626 [main]  DEBUG com.intuit.karate - response time in milliseconds: 2
+1 < 200
+1 < Content-Type: application/json
+1 < Date: Wed, 05 Nov 2025 03:31:49 GMT
+1 < Connection: keep-alive
+1 < Keep-Alive: timeout=5
+1 < Transfer-Encoding: chunked
+{"authToken":"fake-jwt-token"}
+
+22:31:49.630 [main]  DEBUG com.intuit.karate - request:
+2 > GET http://localhost:8080/products
+2 > Authorization: Bearer fake-jwt-token
+2 > Host: localhost:8080
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+2 > Accept-Encoding: gzip,deflate
+
+
+22:31:49.632 [main]  DEBUG com.intuit.karate - response time in milliseconds: 2
+2 < 200
+2 < Content-Type: application/json
+2 < Date: Wed, 05 Nov 2025 03:31:49 GMT
+2 < Connection: keep-alive
+2 < Keep-Alive: timeout=5
+2 < Transfer-Encoding: chunked
+[{"id":1,"name":"Item 1","price":10},{"id":2,"name":"Item 2","price":20}]
+
+22:31:50.326 [main]  INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 1 (0 remaining) karate/api/SauceDemoApi.feature
+22:34:14.012 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+22:34:14.254 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+22:34:14.260 [main]  INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1762313654256
+22:34:15.289 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:34:15.755 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:34:15.815 [main]  DEBUG com.intuit.karate - response time in milliseconds: 56
+1 < 200
+1 < Content-Type: application/json
+1 < Date: Wed, 05 Nov 2025 03:34:15 GMT
+1 < Connection: keep-alive
+1 < Keep-Alive: timeout=5
+1 < Transfer-Encoding: chunked
+{"authToken":"fake-jwt-token"}
+
+22:34:15.843 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:34:15.851 [main]  DEBUG com.intuit.karate - request:
+1 > GET http://localhost:8080/products
+1 > Accept: application/json
+1 > Content-Type: application/json
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+
+
+22:34:15.857 [main]  DEBUG com.intuit.karate - response time in milliseconds: 3
+1 < 200
+1 < Content-Type: application/json
+1 < Date: Wed, 05 Nov 2025 03:34:15 GMT
+1 < Connection: keep-alive
+1 < Keep-Alive: timeout=5
+1 < Transfer-Encoding: chunked
+[{"id":1,"name":"Item 1","price":10},{"id":2,"name":"Item 2","price":20}]
+
+22:34:15.877 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:34:15.883 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:34:15.887 [main]  DEBUG com.intuit.karate - response time in milliseconds: 4
+1 < 200
+1 < Content-Type: application/json
+1 < Date: Wed, 05 Nov 2025 03:34:15 GMT
+1 < Connection: keep-alive
+1 < Keep-Alive: timeout=5
+1 < Transfer-Encoding: chunked
+{"authToken":"fake-jwt-token"}
+
+22:34:15.897 [main]  DEBUG com.intuit.karate - request:
+2 > GET http://localhost:8080/products
+2 > Authorization: Bearer fake-jwt-token
+2 > Host: localhost:8080
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+2 > Accept-Encoding: gzip,deflate
+
+
+22:34:15.901 [main]  DEBUG com.intuit.karate - response time in milliseconds: 3
+2 < 200
+2 < Content-Type: application/json
+2 < Date: Wed, 05 Nov 2025 03:34:15 GMT
+2 < Connection: keep-alive
+2 < Keep-Alive: timeout=5
+2 < Transfer-Encoding: chunked
+[{"id":1,"name":"Item 1","price":10},{"id":2,"name":"Item 2","price":20}]
+
+22:34:15.905 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:34:15.912 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:34:15.915 [main]  DEBUG com.intuit.karate - response time in milliseconds: 2
+1 < 200
+1 < Content-Type: application/json
+1 < Date: Wed, 05 Nov 2025 03:34:15 GMT
+1 < Connection: keep-alive
+1 < Keep-Alive: timeout=5
+1 < Transfer-Encoding: chunked
+{"authToken":"fake-jwt-token"}
+
+22:34:15.920 [main]  DEBUG com.intuit.karate - request:
+2 > GET http://localhost:8080/products
+2 > Authorization: Bearer fake-jwt-token
+2 > Host: localhost:8080
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+2 > Accept-Encoding: gzip,deflate
+
+
+22:34:15.922 [main]  DEBUG com.intuit.karate - response time in milliseconds: 2
+2 < 200
+2 < Content-Type: application/json
+2 < Date: Wed, 05 Nov 2025 03:34:15 GMT
+2 < Connection: keep-alive
+2 < Keep-Alive: timeout=5
+2 < Transfer-Encoding: chunked
+[{"id":1,"name":"Item 1","price":10},{"id":2,"name":"Item 2","price":20}]
+
+22:34:16.529 [main]  INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 1 (0 remaining) karate/api/SauceDemoApi.feature
+22:39:46.478 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+22:39:46.732 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+22:39:46.732 [main]  INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1762313986732
+22:39:47.779 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:39:48.220 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:39:48.270 [main]  DEBUG com.intuit.karate - response time in milliseconds: 48
+1 < 200
+1 < Content-Type: application/json
+1 < Date: Wed, 05 Nov 2025 03:39:48 GMT
+1 < Connection: keep-alive
+1 < Keep-Alive: timeout=5
+1 < Transfer-Encoding: chunked
+{"authToken":"fake-jwt-token"}
+
+22:39:48.297 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:39:48.298 [main]  DEBUG com.intuit.karate - request:
+1 > GET http://localhost:8080/products
+1 > Accept: application/json
+1 > Content-Type: application/json
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+
+
+22:39:48.298 [main]  DEBUG com.intuit.karate - response time in milliseconds: 0
+1 < 200
+1 < Content-Type: application/json
+1 < Date: Wed, 05 Nov 2025 03:39:48 GMT
+1 < Connection: keep-alive
+1 < Keep-Alive: timeout=5
+1 < Transfer-Encoding: chunked
+[{"id":1,"name":"Item 1","price":10},{"id":2,"name":"Item 2","price":20}]
+
+22:39:48.321 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:39:48.329 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:39:48.332 [main]  DEBUG com.intuit.karate - response time in milliseconds: 2
+1 < 200
+1 < Content-Type: application/json
+1 < Date: Wed, 05 Nov 2025 03:39:48 GMT
+1 < Connection: keep-alive
+1 < Keep-Alive: timeout=5
+1 < Transfer-Encoding: chunked
+{"authToken":"fake-jwt-token"}
+
+22:39:48.341 [main]  DEBUG com.intuit.karate - request:
+2 > GET http://localhost:8080/products
+2 > Authorization: Bearer fake-jwt-token
+2 > Host: localhost:8080
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+2 > Accept-Encoding: gzip,deflate
+
+
+22:39:48.344 [main]  DEBUG com.intuit.karate - response time in milliseconds: 3
+2 < 200
+2 < Content-Type: application/json
+2 < Date: Wed, 05 Nov 2025 03:39:48 GMT
+2 < Connection: keep-alive
+2 < Keep-Alive: timeout=5
+2 < Transfer-Encoding: chunked
+[{"id":1,"name":"Item 1","price":10},{"id":2,"name":"Item 2","price":20}]
+
+22:39:48.353 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+22:39:48.356 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+22:39:48.359 [main]  DEBUG com.intuit.karate - response time in milliseconds: 1
+1 < 200
+1 < Content-Type: application/json
+1 < Date: Wed, 05 Nov 2025 03:39:48 GMT
+1 < Connection: keep-alive
+1 < Keep-Alive: timeout=5
+1 < Transfer-Encoding: chunked
+{"authToken":"fake-jwt-token"}
+
+22:39:48.362 [main]  DEBUG com.intuit.karate - request:
+2 > GET http://localhost:8080/products
+2 > Authorization: Bearer fake-jwt-token
+2 > Host: localhost:8080
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+2 > Accept-Encoding: gzip,deflate
+
+
+22:39:48.365 [main]  DEBUG com.intuit.karate - response time in milliseconds: 3
+2 < 200
+2 < Content-Type: application/json
+2 < Date: Wed, 05 Nov 2025 03:39:48 GMT
+2 < Connection: keep-alive
+2 < Keep-Alive: timeout=5
+2 < Transfer-Encoding: chunked
+[{"id":1,"name":"Item 1","price":10},{"id":2,"name":"Item 2","price":20}]
+
+22:39:48.921 [main]  INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 1 (0 remaining) karate/api/SauceDemoApi.feature
+23:01:03.804 [main]  INFO  com.intuit.karate - Karate version: 1.4.0
+23:01:04.051 [main]  DEBUG com.intuit.karate.Suite - [config] karate/karate-config.js
+23:01:04.055 [main]  INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1762315264052
+23:01:05.035 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+23:01:05.445 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+23:01:05.499 [main]  DEBUG com.intuit.karate - response time in milliseconds: 50
+1 < 200
+1 < Content-Type: application/json
+1 < Date: Wed, 05 Nov 2025 04:01:05 GMT
+1 < Connection: keep-alive
+1 < Keep-Alive: timeout=5
+1 < Transfer-Encoding: chunked
+{"authToken":"fake-jwt-token"}
+
+23:01:05.524 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+23:01:05.528 [main]  DEBUG com.intuit.karate - request:
+1 > GET http://localhost:8080/products
+1 > Accept: application/json
+1 > Content-Type: application/json
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+
+
+23:01:05.530 [main]  DEBUG com.intuit.karate - response time in milliseconds: 2
+1 < 200
+1 < Content-Type: application/json
+1 < Date: Wed, 05 Nov 2025 04:01:05 GMT
+1 < Connection: keep-alive
+1 < Keep-Alive: timeout=5
+1 < Transfer-Encoding: chunked
+[{"id":1,"name":"Item 1","price":10},{"id":2,"name":"Item 2","price":20}]
+
+23:01:05.551 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+23:01:05.555 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+23:01:05.557 [main]  DEBUG com.intuit.karate - response time in milliseconds: 2
+1 < 200
+1 < Content-Type: application/json
+1 < Date: Wed, 05 Nov 2025 04:01:05 GMT
+1 < Connection: keep-alive
+1 < Keep-Alive: timeout=5
+1 < Transfer-Encoding: chunked
+{"authToken":"fake-jwt-token"}
+
+23:01:05.568 [main]  DEBUG com.intuit.karate - request:
+2 > GET http://localhost:8080/products
+2 > Authorization: Bearer fake-jwt-token
+2 > Host: localhost:8080
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+2 > Accept-Encoding: gzip,deflate
+
+
+23:01:05.570 [main]  DEBUG com.intuit.karate - response time in milliseconds: 2
+2 < 200
+2 < Content-Type: application/json
+2 < Date: Wed, 05 Nov 2025 04:01:05 GMT
+2 < Connection: keep-alive
+2 < Keep-Alive: timeout=5
+2 < Transfer-Encoding: chunked
+[{"id":1,"name":"Item 1","price":10},{"id":2,"name":"Item 2","price":20}]
+
+23:01:05.576 [main]  INFO  com.intuit.karate - Karate Config Loaded: {
+  "baseUrl": "http://localhost:8080",
+  "username": "standard_user",
+  "password": "secret_sauce"
+}
+ 
+23:01:05.580 [main]  DEBUG com.intuit.karate - request:
+1 > POST http://localhost:8080/login
+1 > Accept: application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 54
+1 > Host: localhost:8080
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+1 > Accept-Encoding: gzip,deflate
+{"username":"standard_user","password":"secret_sauce"}
+
+23:01:05.583 [main]  DEBUG com.intuit.karate - response time in milliseconds: 2
+1 < 200
+1 < Content-Type: application/json
+1 < Date: Wed, 05 Nov 2025 04:01:05 GMT
+1 < Connection: keep-alive
+1 < Keep-Alive: timeout=5
+1 < Transfer-Encoding: chunked
+{"authToken":"fake-jwt-token"}
+
+23:01:05.588 [main]  DEBUG com.intuit.karate - request:
+2 > GET http://localhost:8080/products
+2 > Authorization: Bearer fake-jwt-token
+2 > Host: localhost:8080
+2 > Connection: Keep-Alive
+2 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.17)
+2 > Accept-Encoding: gzip,deflate
+
+
+23:01:05.590 [main]  DEBUG com.intuit.karate - response time in milliseconds: 2
+2 < 200
+2 < Content-Type: application/json
+2 < Date: Wed, 05 Nov 2025 04:01:05 GMT
+2 < Connection: keep-alive
+2 < Keep-Alive: timeout=5
+2 < Transfer-Encoding: chunked
+[{"id":1,"name":"Item 1","price":10},{"id":2,"name":"Item 2","price":20}]
+
+23:01:06.128 [main]  INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 1 (0 remaining) karate/api/SauceDemoApi.feature
